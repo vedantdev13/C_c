@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+backend/.env
+frontend/.env
+dist/
+build/
+backend_code.txt
+frontend_code.txt
+full_project.txt

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════
+   CodeDuel Design System — Premium Light SaaS Edition
+   Inspired by Stripe, Linear, Notion, Cloudflare, GitHub, & Vercel
+   ═══════════════════════════════════════════════════════════════ */
+@theme {
+  /* Core Color Palette */
+  --color-canvas: #F7F9FC;
+  --color-surface: #FFFFFF;
+  --color-card: #FFFFFF;
+  --color-primary: #0057AD;
+  --color-primary-hover: #00468C;
+  --color-secondary: #2F80ED;
+  --color-accent-yellow: #F4C542;
+  --color-accent-yellow-hover: #E5B632;
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  /* Typography Colors */
+  --color-text-main: #111827;
+  --color-text-muted: #6B7280;
+  --color-text-subtle: #9CA3AF;
+  --color-border-subtle: #E5E7EB;
+  --color-hover-state: #F3F4F6;
+
+  /* Border Radius */
+  --radius-2xl: 18px;
+  --radius-xl: 12px;
+
+  /* Legacy alias compatibility for smooth UI migration */
+  --color-neon-blue: #0057AD;
+  --color-neon-purple: #2F80ED;
+  --color-neon-cyan: #0284C7;
+  --color-neon-green: #22C55E;
+  --color-neon-red: #EF4444;
+  --color-neon-orange: #F59E0B;
+
+  --color-dark-950: #F7F9FC;
+  --color-dark-900: #FFFFFF;
+  --color-dark-800: #F3F4F6;
+  --color-dark-700: #E5E7EB;
+  --color-dark-600: #D1D5DB;
+  --color-dark-500: #9CA3AF;
+
+  /* Animations */
+  --animate-shimmer: shimmer 2s linear infinite;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Keyframes
+   ═══════════════════════════════════════════════════════════════ */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Global Base Styles
+   ═══════════════════════════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F7F9FC;
+  color: #111827;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Clean Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F9FC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Utility Classes & Component Bases
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Focus Ring */
+.focus-ring {
+  outline: none;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.focus-ring:focus-visible, .focus-ring:focus {
+  border-color: #0057AD;
+  box-shadow: 0 0 0 3px rgba(0, 87, 173, 0.2);
+}
+
+/* Soft SaaS Shadow Utilities */
+.shadow-saas {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+.shadow-saas-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+.shadow-saas-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+}
